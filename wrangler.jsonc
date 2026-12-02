@@ -4,7 +4,7 @@
   "name": "prove-website",
   "main": "src/entry.py",
   "compatibility_date": "2026-11-30",
-  "compatibility_flags": ["python_workers"],
+  "compatibility_flags": ["python_workers", "disable_python_external_sdk"],
 
   // Static pages (HTML/CSS/JS) built into ./public by build.py
   "assets": {
