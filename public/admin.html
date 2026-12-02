@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en-CA">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Customer requests | PROVE Commissioning</title>
+  <meta name="description" content="Internal.">
+  <link rel="canonical" href="https://provecx.ca/admin">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Customer requests | PROVE Commissioning">
+  <meta property="og:description" content="Internal.">
+  <meta property="og:url" content="https://provecx.ca/admin">
+  <meta property="og:image" content="https://provecx.ca/img/og-image.png">
+  <meta name="theme-color" content="#260C46">
+  <meta name="robots" content="noindex, nofollow">
+  <link rel="icon" href="/img/favicon.svg" type="image/svg+xml">
+  <link rel="icon" href="/img/favicon-32.png" sizes="32x32" type="image/png">
+  <link rel="apple-touch-icon" href="/img/apple-touch-icon.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/css/site.css">
+  <script>document.documentElement.classList.add('js')</script>
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="site-header">
+    <div class="wrap">
+      <a class="brand" href="/" aria-label="PROVE Commissioning home"><img src="/img/prove-logo.svg" alt="PROVE Commissioning" width="748" height="234"></a>
+      <button class="menu-toggle" aria-label="Open menu" aria-expanded="false" aria-controls="nav"><span></span><span></span><span></span></button>
+      <nav class="nav" id="nav" aria-label="Main">
+        <a href="/">Home</a>
+        <a href="/commissioning">Commissioning</a>
+        <a href="/approach">Approach</a>
+        <a href="/about">About</a>
+        <a class="btn" href="/contact">Contact us</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <section style="padding-top:60px">
+      <div class="wrap">
+        <p class="eyebrow">Internal</p>
+        <h2>Customer requests</h2>
+        <div class="admin-bar" id="login">
+          <div><label for="token">Admin key</label><input id="token" type="password" autocomplete="off" placeholder="Enter admin key"></div>
+          <button class="btn" id="load">Open requests</button>
+        </div>
+        <div class="admin-bar" id="filters" hidden>
+          <div>
+            <label for="filter">Status</label>
+            <select id="filter">
+              <option value="">All</option><option value="new">New</option><option value="contacted">Contacted</option>
+              <option value="proposal">Proposal sent</option><option value="won">Won</option><option value="closed">Closed</option>
+            </select>
+          </div>
+          <button class="btn outline" id="refresh">Refresh</button>
+          <button class="btn outline" id="csv">Export CSV</button>
+          <span class="meta" id="count"></span>
+        </div>
+        <p class="note" id="admin-msg" role="status"></p>
+        <div id="list"></div>
+      </div>
+    </section>
+    <script src="/js/admin.js" defer></script>
+
+  </main>
+  <footer class="site-footer">
+    <div class="wrap">
+      <div class="top">
+        <div>
+          <img src="/img/prove-logo-white.svg" alt="PROVE Commissioning" width="748" height="234">
+          <p>Independent commissioning for new buildings in British Columbia. Measured performance. Clear evidence.</p>
+        </div>
+        <div>
+          <h4>Explore</h4>
+          <ul>
+            <li><a href="/commissioning">Commissioning services</a></li>
+            <li><a href="/approach">Our approach</a></li>
+            <li><a href="/about">About</a></li>
+            <li><a href="/contact">Contact</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4>Contact</h4>
+          <ul>
+            <li><a href="mailto:info@provecx.ca">info@provecx.ca</a></li>
+            <li>British Columbia, Canada</li>
+          </ul>
+        </div>
+      </div>
+      <div class="bottom">
+        <span>&copy; <span data-year>2026</span> PROVE Commissioning Ltd. All rights reserved.</span>
+        <span>provecx.ca</span>
+      </div>
+    </div>
+  </footer>
+  <script src="/js/site.js" defer></script>
+</body>
+</html>

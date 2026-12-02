@@ -1,0 +1,14 @@
+{
+  "name": "prove-website",
+  "private": true,
+  "description": "PROVE Commissioning website (provecx.ca): static HTML/CSS pages + Python Worker + D1 customer requests",
+  "scripts": {
+    "build": "python3 build.py",
+    "dev": "npx wrangler dev",
+    "db:migrate": "npx wrangler d1 migrations apply DB --remote",
+    "deploy": "npx wrangler d1 migrations apply DB --remote && npx wrangler deploy"
+  },
+  "devDependencies": {
+    "wrangler": "^4.170.0"
+  }
+}

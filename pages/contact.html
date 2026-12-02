@@ -1,0 +1,62 @@
+    <section class="page-hero" style="padding:0">
+      <div class="wrap">
+        <p class="eyebrow">Contact</p>
+        <h1>Tell us about your project.</h1>
+        <p class="lead">Share the project stage, building type and systems involved, and we will come back to you with next steps.</p>
+      </div>
+    </section>
+
+    <section aria-label="Contact form">
+      <div class="wrap grid-2">
+        <form class="form reveal" id="contact-form" novalidate>
+          <div class="form-success" id="form-success" hidden>
+            <h3>Thank you, your request has been received.</h3>
+            <p>A member of the PROVE team will be in touch shortly. For anything urgent, email <a href="mailto:info@provecx.ca">info@provecx.ca</a>.</p>
+          </div>
+          <div class="row">
+            <div><label for="name">Name</label><input id="name" name="name" autocomplete="name" required></div>
+            <div><label for="company">Organisation</label><input id="company" name="company" autocomplete="organization"></div>
+          </div>
+          <div class="row">
+            <div><label for="email">Email</label><input id="email" name="email" type="email" autocomplete="email" required></div>
+            <div><label for="phone">Phone</label><input id="phone" name="phone" type="tel" autocomplete="tel"></div>
+          </div>
+          <div class="row">
+            <div>
+              <label for="stage">Project stage</label>
+              <select id="stage" name="stage">
+                <option value="">Select…</option>
+                <option>Concept / early design</option>
+                <option>Design development</option>
+                <option>Construction documents / tender</option>
+                <option>Under construction</option>
+                <option>Nearing handover</option>
+              </select>
+            </div>
+            <div><label for="type">Building type</label><input id="type" name="type" placeholder="e.g. multi-family, office, institutional"></div>
+          </div>
+          <div><label for="location">Project location</label><input id="location" name="location" placeholder="City or site address"></div>
+          <div class="hp" aria-hidden="true"><label for="website">Leave this field empty</label><input id="website" name="website" tabindex="-1" autocomplete="off"></div>
+          <div><label for="message">Project details</label><textarea id="message" name="message" required placeholder="Size, systems, schedule and any specified commissioning requirements"></textarea></div>
+          <div><button class="btn" type="submit">Send enquiry <span class="arrow">&rarr;</span></button></div>
+          <p class="note" id="form-note" role="status" aria-live="polite">We use these details only to respond to your enquiry.</p>
+        </form>
+        <aside class="reveal">
+          <div class="contact-card">
+            <h3>Email us directly</h3>
+            <p>For proposals, project questions or general enquiries:</p>
+            <p><a href="mailto:info@provecx.ca">info@provecx.ca</a></p>
+            <p style="margin-top:28px;margin-bottom:0">Serving new-building projects across British Columbia.</p>
+          </div>
+          <div style="padding:30px 4px 0">
+            <h3>Helpful to include</h3>
+            <ul class="checks">
+              <li>Project location and building type</li>
+              <li>Current stage and target completion</li>
+              <li>Mechanical systems and controls in scope</li>
+              <li>Any specified commissioning requirements</li>
+            </ul>
+          </div>
+        </aside>
+      </div>
+    </section>

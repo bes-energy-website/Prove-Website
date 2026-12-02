@@ -1,0 +1,25 @@
+    <section style="padding-top:60px">
+      <div class="wrap">
+        <p class="eyebrow">Internal</p>
+        <h2>Customer requests</h2>
+        <div class="admin-bar" id="login">
+          <div><label for="token">Admin key</label><input id="token" type="password" autocomplete="off" placeholder="Enter admin key"></div>
+          <button class="btn" id="load">Open requests</button>
+        </div>
+        <div class="admin-bar" id="filters" hidden>
+          <div>
+            <label for="filter">Status</label>
+            <select id="filter">
+              <option value="">All</option><option value="new">New</option><option value="contacted">Contacted</option>
+              <option value="proposal">Proposal sent</option><option value="won">Won</option><option value="closed">Closed</option>
+            </select>
+          </div>
+          <button class="btn outline" id="refresh">Refresh</button>
+          <button class="btn outline" id="csv">Export CSV</button>
+          <span class="meta" id="count"></span>
+        </div>
+        <p class="note" id="admin-msg" role="status"></p>
+        <div id="list"></div>
+      </div>
+    </section>
+    <script src="/js/admin.js" defer></script>
